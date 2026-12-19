@@ -1,0 +1,29 @@
+# TripSync
+
+> Plan Together. Travel Together. Split Smarter.
+
+Live URL: https://tripsyncpro.vercel.app
+
+TripSync is a collaborative, mobile-first web application (installable PWA) for planning group trips, coordinating travel teams, and managing shared expenses with exact accounting.
+
+## Core Capabilities
+
+- **Trip Management**: Multi-step trip creation, cover images, multiple destinations, lifecycle statuses (Planning, Upcoming, Ongoing, Completed, Archived), and secure invitation codes with role-based permissions (Owner, Admin, Editor, Member).
+- **Day-Wise Itinerary Builder**: Chronological timeline with activities, times, locations, booking confirmations, completion tracking, and interactive trip calendar overview.
+- **4-Way Expense Splitting**: Equal, unequal, percentage, and share-based splits calculated in integer minor units (e.g., paise) to avoid floating-point rounding errors. Includes creator/owner management controls.
+- **Balances & Debt Simplification**: Deterministic debt optimization minimizing the number of settlement transfers, with role-scoped visibility so members see their own dues clearly.
+- **Group Voting & Polls**: Trip owners create polls for destinations, hotels, restaurants, activities, dates, and transport — complete with live vote analytics.
+- **Real-Time Group Chat**: Dedicated trip channels with pinned owner announcements, attachments, replies, and reactions.
+- **Emergency Information Vault**: Owner-managed emergency, medical, embassy, transport, and insurance contacts accessible to all members.
+- **Member Responsibilities & Packing Tasks**: Assign packing items or responsibilities to individual members, multiple selected members, or all members at once, with private member task views and completion alerts.
+- **Budgets, Analytics & Exports**: Group and individual trip budgets, interactive Recharts visualizations, category breakdowns, daily/cumulative spend curves, and PDF/CSV exports.
+- **Real-Time Notifications**: Live in-app notification center with filtering, chronological grouping, and configurable preferences.
+- **Installable PWA**: Works seamlessly on iOS and Android browsers with home-screen shortcuts and app quick actions.
+
+## Public Pages
+
+- [Home](https://tripsyncpro.vercel.app/): Product overview, interactive workspace preview, comparison, and FAQ.
+- [Register](https://tripsyncpro.vercel.app/register): Create a free TripSync account (email/password or Google sign-in).
+- [Login](https://tripsyncpro.vercel.app/login): Sign in to existing TripSync workspace.
+- [Privacy Policy](https://tripsyncpro.vercel.app/privacy): Privacy terms and data handling.
+- [Terms of Service](https://tripsyncpro.vercel.app/terms): Usage terms.
