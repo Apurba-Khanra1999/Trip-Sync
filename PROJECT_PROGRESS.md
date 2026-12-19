@@ -1,0 +1,10 @@
+# TripSync Project Progress
+
+## Completed
+- **Stage 1 – Foundation**: Next.js 16 App Router, strict TypeScript, Tailwind CSS v4, Neon Serverless PostgreSQL (`drizzle-orm`), 27-table normalized schema, Drizzle Kit migrations applied, Better Auth (`email/password`, Google OAuth, email verification, password reset, session management), responsive mobile-first app shell (`AppSidebar`, `MobileBottomNavigation`, `AppHeader`, `NotificationDropdown`), dark/light mode.
+- **Stage 2 – Trip Management & RBAC**: Personalized dashboard, 5-step trip creation wizard, trip status lifecycle computation, member management with Owner/Admin/Editor/Member RBAC, hashed invitation codes (`TRP-XXXXXX`), shareable `/join/[invitation-token]` links, and join request approval workflow.
+- **Stage 3 – Itinerary & Maps**: Day-wise itinerary builder, Timeline/List/Map views, drag-and-drop activity reordering, completion tracking, booking references, and Google Maps / external navigation integration.
+- **Stage 4 – Expense Engine & Settlements**: Integer minor-unit financial arithmetic (`src/lib/finance.ts`), all 4 split methods (`equal`, `unequal`, `percentage`, `shares`) with deterministic remainder allocation, transactional expense creation + audit logs, net balance calculation, deterministic debt simplification (`simplifyDebts`), and settlement recording/confirmation workflow.
+- **Stage 5 – Collaboration**: Real-time group chat (Pusher abstraction + polling fallback, persisted in PostgreSQL, replies, emoji reactions, location sharing, search), private document management with magic-byte content validation & S3/local storage, trip activity feed, and idempotent in-app notifications.
+- **Stage 6 – Analytics & Exports**: Budget utilization tracking & alerts, Recharts visualizations (Category Pie, Member Paid vs Share Bar, Daily Trend Area), server-side PDF report generation (`pdf-lib`), and CSV exports.
+- **Stage 7 – Optimization & Verification**: Installable PWA (`manifest.ts`, `public/sw.js`), Vitest unit tests (10/10 passing), Playwright E2E suite (`e2e/tripsync.spec.ts`), `tsc --noEmit` (0 errors), and `next build` (55 routes built cleanly).
