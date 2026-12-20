@@ -6,7 +6,9 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import {
+  ArrowLeft,
   CheckCircle2,
+  Compass,
   Eye,
   EyeOff,
   Loader2,
@@ -161,12 +163,46 @@ export default function RegisterPage() {
         </div>
       </div>
 
-      {/* Right Auth Form Panel */}
-      <div className="flex flex-col items-center justify-center px-4 py-10 sm:px-8">
-        <div className="w-full max-w-[440px] space-y-6">
-          <div className="flex flex-col items-center text-center space-y-2">
+      {/* Right Auth Form Panel (Mobile Travel Sheet + Desktop Form) */}
+      <div className="flex flex-col lg:items-center lg:justify-center lg:px-8 lg:py-10">
+        {/* Mobile Scenic Travel Hero Banner */}
+        <div className="relative h-56 w-full overflow-hidden lg:hidden">
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+            alt="Scenic mountain valley"
+            className="h-full w-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-black/25" />
+
+          <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 rounded-full bg-white/20 backdrop-blur-md border border-white/25 px-3 py-1.5 text-xs font-medium text-white"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              Explore
+            </Link>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 backdrop-blur-md border border-white/25 px-3 py-1 text-[11px] font-semibold text-white">
+              <Compass className="h-3.5 w-3.5 text-indigo-200" />
+              TripSync
+            </span>
+          </div>
+
+          <div className="absolute inset-x-5 bottom-11 text-white space-y-1">
+            <p className="text-[11px] font-semibold uppercase tracking-wider text-indigo-200">
+              Start Your Adventure
+            </p>
+            <h1 className="text-2xl font-bold tracking-tight">
+              Create your travel account
+            </h1>
+          </div>
+        </div>
+
+        <div className="relative z-10 -mt-7 flex-1 rounded-t-[2rem] bg-background px-4 pt-6 pb-8 sm:px-6 lg:mt-0 lg:flex-none lg:w-full lg:max-w-[440px] lg:rounded-none lg:bg-transparent lg:p-0 space-y-5">
+          {/* Desktop Brand Header */}
+          <div className="hidden lg:flex flex-col items-center text-center space-y-2">
             <BrandLogo />
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight pt-2">
+            <h1 className="text-3xl font-bold tracking-tight pt-2">
               Create your account
             </h1>
             <p className="text-sm text-muted-foreground">
@@ -174,7 +210,23 @@ export default function RegisterPage() {
             </p>
           </div>
 
-          <div className="rounded-3xl border border-black/[0.06] bg-surface p-6 sm:p-7 shadow-[0_1px_2px_rgba(15,23,42,0.03),0_12px_32px_-12px_rgba(15,23,42,0.1)] space-y-5">
+          {/* Mobile Quick Travel Pills */}
+          <div className="flex items-center justify-center gap-2 lg:hidden">
+            <span className="inline-flex items-center gap-1 rounded-full bg-surface border border-black/[0.06] px-2.5 py-1 text-[11px] font-medium text-muted-foreground shadow-2xs">
+              <MessageSquare className="h-3 w-3 text-sky-500" />
+              Group Chat
+            </span>
+            <span className="inline-flex items-center gap-1 rounded-full bg-surface border border-black/[0.06] px-2.5 py-1 text-[11px] font-medium text-muted-foreground shadow-2xs">
+              <Wallet className="h-3 w-3 text-amber-500" />
+              Smart Budgets
+            </span>
+            <span className="inline-flex items-center gap-1 rounded-full bg-surface border border-black/[0.06] px-2.5 py-1 text-[11px] font-medium text-muted-foreground shadow-2xs">
+              <CheckCircle2 className="h-3 w-3 text-success" />
+              Free
+            </span>
+          </div>
+
+          <div className="rounded-3xl border border-black/[0.06] bg-surface p-5 sm:p-7 shadow-[0_1px_2px_rgba(15,23,42,0.03),0_12px_32px_-12px_rgba(15,23,42,0.1)] space-y-5">
             <Button
               type="button"
               variant="outline"
